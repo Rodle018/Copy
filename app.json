@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "Rapports & PV",
+    "slug": "rapports-pv-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.example.rapportspv",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Cette application a besoin d'accéder à votre caméra pour prendre des photos de vos notes manuscrites."
+      }
+    },
+    "android": {
+      "package": "com.example.rapportspv",
+      "permissions": ["CAMERA"]
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Autoriser $(PRODUCT_NAME) à accéder à votre caméra pour photographier vos notes."
+        }
+      ]
+    ]
+  }
+}

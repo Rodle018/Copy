@@ -55,7 +55,7 @@ enum ENUM_SCALPER_DIRECTION
 //+------------------------------------------------------------------+
 input group "Volume"
 // Lot fixe envoyé tel quel à chaque ordre (jamais recalculé)
-input double                 LotSize        = 0.01;
+input double                 LotSize        = 0.05;
 
 input group "Moyennes mobiles exponentielles (clôture M1)"
 // Période de l'EMA rapide
